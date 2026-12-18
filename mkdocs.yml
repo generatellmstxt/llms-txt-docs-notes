@@ -1,0 +1,5 @@
+site_name: llms.txt for documentation sites
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
